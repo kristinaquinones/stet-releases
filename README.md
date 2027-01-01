@@ -41,12 +41,12 @@ Then follow the in-product getting-started flow to publish your first post.
 
 ### From the dashboard (optional, recommended)
 
-In **Stet → Settings → Advanced**, turn on **Check GitHub for stet updates**. stet checks this public repository when you click **Check now** (or open **Dashboard → Updates**). Nothing installs until you confirm.
+In **Stet → Settings → Advanced**, turn on **Check GitHub for stet updates**. WordPress then checks this public repository about twice a day, and stet checks when you click **Check now**. Nothing installs until you confirm, unless you also turn on **Install updates automatically** (off by default).
 
 - **Stable only (default):** clean semver tags like `0.1.1`.
 - **Include pre-releases:** build-stamped dogfood builds like `0.1.0.65` after each merge to `main`.
 
-No GitHub login is required. If your host shares an IP with many sites, GitHub may rate-limit unauthenticated checks — you can add an optional personal access token in the same settings section. Your posts, Markdown source, and subscriber data stay in the database across upgrades.
+No GitHub login is required. If your host shares an IP with many sites, GitHub may limit how often it can check. stet tells you when to try again, or you can install the zip by hand. Your posts, Markdown source, and subscriber data stay in the database across upgrades.
 
 ### Manual zip upload
 
